@@ -12,7 +12,7 @@ Kapsamlı bir üniversite öğrencisi veri seti (`oğrenci_id`, `ad_soyad`, `gan
 
 | Karşılaştırma Kriteri | JSON (`veri.json`) | MessagePack (`veri.msgpack`) |
 | :--- | :--- | :--- |
-| **Boyut** | ~293 bayt | ~232 bayt |
+| **Boyut** | ~366 bayt | ~287 bayt |
 | **Veri Temsili** | UTF-8 Metin (ASCII karakterler) | İkili (Binary) Bayt Dizisi |
 | **Sözdizimi Yükü** | Süslü parantez, tırnak, iki nokta (ek yük) | Yok (1 baytlık tip başlıkları) |
 | **Okunabilirlik** | Yüksek (Doğrudan metin editörüyle) | Düşük (Çözücü / Hex görüntüleyici gerekir) |
